@@ -906,5 +906,137 @@
   "cat": "Shoes",
   "price": null,
   "price_lo": Infinity
+ },
+ {
+  "slug": "chanel-ballet-flats",
+  "brand": "Chanel",
+  "name": "Ballet Flats",
+  "hero": "assets/chanel-ballet-flats-hero-white-45.jpg",
+  "hover": "assets/chanel-ballet-flats-hover-beauty-closeside.jpg",
+  "carousel": [
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-front-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45b-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-sole-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing1.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside1.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup1.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup2.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Shoes",
+  "price": null,
+  "price_lo": Infinity
+ },
+ {
+  "slug": "lv-clutch",
+  "brand": "Louis Vuitton",
+  "name": "Clutch",
+  "hero": "assets/lv-clutch-hero-white-front.jpg",
+  "hover": "assets/lv-clutch-hover-beauty-inhand.jpg",
+  "carousel": [
+   [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-front-white.jpg",
+    "img"
+   ],
+   [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-below-white.jpg",
+    "img"
+   ],
+   [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-inside-detail.jpg",
+    "img"
+   ],
+   [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1.jpg",
+    "img"
+   ],
+   [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm1.jpg",
+    "img"
+   ],
+   [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm2.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Bags",
+  "price": null,
+  "price_lo": Infinity
+ },
+ {
+  "slug": "chanel-earrings",
+  "brand": "Chanel",
+  "name": "Earrings",
+  "hero": "assets/chanel-earrings-hero-white-front.jpg",
+  "hover": "assets/chanel-earrings-hover-beauty-ear.jpg",
+  "carousel": [
+   [
+    "assets/chanel-earrings-JEW-CHANEL-EARRINGS-001-front-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-earrings-JEW-CHANEL-EARRINGS-001-back-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-earrings-JEW-CHANEL-EARRINGS-001-beauty-ear2.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-earrings-JEW-CHANEL-EARRINGS-001-beauty-earsfront2.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Jewelry",
+  "price": null,
+  "price_lo": Infinity
+ },
+ {
+  "slug": "dior-brooch",
+  "brand": "Dior",
+  "name": "Brooch",
+  "hero": "assets/dior-brooch-hero-white-front.jpg",
+  "hover": "assets/dior-brooch-hover-beauty-pinned.jpg",
+  "carousel": [
+   [
+    "assets/dior-brooch-JEW-DIOR-BROOCH-001-front-white.jpg",
+    "img"
+   ],
+   [
+    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1.jpg",
+    "img"
+   ],
+   [
+    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Jewelry",
+  "price": null,
+  "price_lo": Infinity
  }
 ]
