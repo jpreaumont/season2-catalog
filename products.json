@@ -48,6 +48,58 @@
   "price_lo": Infinity
  },
  {
+  "slug": "prada-symbole-tote",
+  "brand": "Prada",
+  "name": "Symbole Tote",
+  "hero": "assets/prada-symbole-tote-hero-packshot-front.jpg",
+  "hover": "assets/prada-symbole-tote-hover-beauty-inhand.jpg",
+  "carousel": [
+   [
+    "assets/prada-symbole-tote-BAG-001-front-FINAL.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-back-FINAL.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-side1-FINAL.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-side2-FINAL.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-beauty-g1.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-beauty-g2.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-beauty-p3-crook.jpg",
+    "img"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-beauty-g1-clip-5s.mp4",
+    "vid"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-beauty-crook-clip-5s.mp4",
+    "vid"
+   ],
+   [
+    "assets/prada-symbole-tote-BAG-001-model-walk-5s.mp4",
+    "vid"
+   ]
+  ],
+  "cat": "Bags",
+  "price": null,
+  "price_lo": Infinity
+ },
+ {
   "slug": "chanel-blue-tweed-jacket",
   "brand": "Chanel",
   "name": "Blue Tweed Jacket",
