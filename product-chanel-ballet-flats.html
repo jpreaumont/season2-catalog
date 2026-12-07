@@ -54,29 +54,19 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 <div class="price tbd">Being quoted 估价中</div></div>
 <div class="carousel">
 <div class="stage" id="stage"><img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-side-white.9f7b9822.jpg" class="media on" data-i="0">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-front-white.5ed00b99.jpg" class="media" data-i="1">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white.f8b7c765.jpg" class="media" data-i="2">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-sole-white.c1db18b1.jpg" class="media" data-i="3">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing2.5e117938.jpg" class="media" data-i="4">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2.36f13261.jpg" class="media" data-i="5">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup1.ff4be85e.jpg" class="media" data-i="6">
-<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup2.2000fe9a.jpg" class="media" data-i="7">
+<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2.36f13261.jpg" class="media" data-i="1">
+<img src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing1.85bbc2a9.jpg" class="media" data-i="2">
 
 <button class="prev" onclick="step(-1)">‹</button><button class="next" onclick="step(1)">›</button>
 </div>
 <div class="count" id="count"></div>
 <div class="thumbs"><img class="th on" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-side-white.9f7b9822.jpg" data-i="0" onclick="go(0)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-front-white.5ed00b99.jpg" data-i="1" onclick="go(1)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white.f8b7c765.jpg" data-i="2" onclick="go(2)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-sole-white.c1db18b1.jpg" data-i="3" onclick="go(3)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing2.5e117938.jpg" data-i="4" onclick="go(4)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2.36f13261.jpg" data-i="5" onclick="go(5)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup1.ff4be85e.jpg" data-i="6" onclick="go(6)">
-<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup2.2000fe9a.jpg" data-i="7" onclick="go(7)">
+<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2.36f13261.jpg" data-i="1" onclick="go(1)">
+<img class="th" src="assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing1.85bbc2a9.jpg" data-i="2" onclick="go(2)">
 </div>
 </div>
 <script>
-const media = [{"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-side-white"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-front-white"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-sole-white"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing2"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup1"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup2"}];
+const media = [{"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-side-white"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2"}, {"type": "img", "src": "chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing1"}];
 let idx = 0;
 function show() {
   document.querySelectorAll('.media').forEach((el, i) => {

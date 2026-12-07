@@ -919,31 +919,11 @@
     "img"
    ],
    [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-front-white.jpg",
-    "img"
-   ],
-   [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white.jpg",
-    "img"
-   ],
-   [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-sole-white.jpg",
-    "img"
-   ],
-   [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing2.jpg",
-    "img"
-   ],
-   [
     "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2.jpg",
     "img"
    ],
    [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup1.jpg",
-    "img"
-   ],
-   [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeup2.jpg",
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing1.jpg",
     "img"
    ]
   ],
@@ -956,7 +936,7 @@
   "brand": "Louis Vuitton",
   "name": "Clutch",
   "hero": "assets/lv-clutch-hero-white-front.jpg",
-  "hover": "assets/lv-clutch-hover-beauty-inhand.jpg",
+  "hover": "assets/lv-clutch-hover-beauty-chest.jpg",
   "carousel": [
    [
     "assets/lv-clutch-BAG-LV-CLUTCH-001-front-white.jpg",
@@ -972,10 +952,6 @@
    ],
    [
     "assets/lv-clutch-BAG-LV-CLUTCH-001-inside-detail.jpg",
-    "img"
-   ],
-   [
-    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1-v2.jpg",
     "img"
    ],
    [
@@ -1031,10 +1007,6 @@
     "img"
    ],
    [
-    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1-v2.jpg",
-    "img"
-   ],
-   [
     "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2-v2.jpg",
     "img"
    ]
@@ -1059,10 +1031,6 @@
     "img"
    ],
    [
-    "assets/chanel-brooch-JEW-CHANEL-BROOCH-001-beauty-pinned1.jpg",
-    "img"
-   ],
-   [
     "assets/chanel-brooch-JEW-CHANEL-BROOCH-001-beauty-pinned2.jpg",
     "img"
    ]
@@ -1079,11 +1047,11 @@
   "hover": "assets/hermes-bracelet-hover-beauty-wrist.jpg",
   "carousel": [
    [
-    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-beauty-wrist1.jpg",
+    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-beauty-wrist1-v2.jpg",
     "img"
    ],
    [
-    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-beauty-wrist2.jpg",
+    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-beauty-wrist2-v2.jpg",
     "img"
    ],
    [
