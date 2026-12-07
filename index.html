@@ -14,13 +14,14 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 .nav button.on { color:#111; border-bottom-color:#111; }
 .intro { text-align:center; padding:20px 24px 10px; max-width:720px; margin:0 auto; }
 .intro p { font-size:12px; color:#555; line-height:1.7; letter-spacing:.3px; }
-.prog { max-width:560px; margin:16px auto 0; height:7px; background:#dcdcdc; border-radius:4px; }
+.progwrap { display:flex; align-items:center; gap:12px; max-width:600px; margin:28px auto 0; }
+.prog { position:relative; flex:1; height:7px; background:#dcdcdc; border-radius:4px; }
 .prog .bar { height:7px; background:#111; border-radius:4px; }
+.prog .pct { position:absolute; bottom:calc(100% + 5px); transform:translateX(-50%); font-size:10px; color:#444; letter-spacing:.08em; font-weight:600; }
+.drop { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; color:#111; opacity:0; transition:opacity .45s ease, color .6s ease; white-space:nowrap; }
+.drop.show { opacity:1; }
+.drop.dim { color:#999; }
 .proglabel { font-size:11px; color:#444; letter-spacing:.2em; margin-top:8px; text-transform:uppercase; font-weight:600; }
-.proglabel .sep { margin:0 9px; color:#bbb; }
-.proglabel .tail { opacity:0; transition:opacity .45s ease, color .6s ease; color:#111; }
-.proglabel .tail.show { opacity:1; }
-.proglabel .tail.dim { color:#999; }
 .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; padding:0 2px; }
 @media (max-width:800px){ .grid { grid-template-columns:repeat(2,1fr); } }
 .card { display:block; text-decoration:none; color:inherit; position:relative; }
@@ -54,8 +55,11 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 <p>This is just an AI-generated preview of the 29 pieces we have under consignment so far.<br>
 Our objective is to get 100 pieces!<br>
 Be part of our first sales drop and enjoy a discounted commission fee.</p>
-<div class="prog"><div class="bar" id="progbar" style="width:29%"></div></div>
-<div class="proglabel">29 / 100 pieces under consignment<span class="tail" id="droptail"><span class="sep">·</span>1st Sales Drop</span></div>
+<div class="progwrap">
+<div class="prog"><div class="bar" id="progbar" style="width:29%"></div><span class="pct" id="progpct" style="left:29%">29%</span></div>
+<span class="drop" id="progdrop">1st Drop</span>
+</div>
+<div class="proglabel">29 / 100 pieces under consignment</div>
 </div>
 <div class="grid" id="grid">
 <a class="card" data-cat="Shoes" data-name="black heeled mules" data-idx="0" href="product-prada-mules.html">
@@ -157,22 +161,37 @@ document.querySelectorAll('.nav button').forEach(b => b.onclick = () => {
   document.querySelectorAll('.nav button').forEach(x => x.classList.remove('on'));
   b.classList.add('on'); cat = b.dataset.cat; apply();
 });
-// progress-bar load animation (round 7): 0 -> 100% -> "1st Sales Drop" at the end -> back to real standing, mention dims grey
+// progress-bar load animation (round 7-8): 0 -> 100% -> "1ST DROP" at the end -> back to real standing,
+// mention dims grey; % counter rides the bar tip the whole way (rAF tween so the % tracks every frame)
 const TARGET = 29;
 const bar = document.getElementById('progbar');
-const tail = document.getElementById('droptail');
-if (bar && tail) {
-  bar.style.width = '0%';
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    bar.style.transition = 'width 1.25s cubic-bezier(.25,.7,.25,1)';
-    bar.style.width = '100%';
-  }));
-  setTimeout(() => tail.classList.add('show'), 1300);   // mention appears at the end
-  setTimeout(() => {
-    bar.style.transition = 'width .9s cubic-bezier(.55,.05,.25,1)';
-    bar.style.width = TARGET + '%';
-    tail.classList.add('dim');                          // settles grey where we stand
-  }, 2300);
+const pc = document.getElementById('progpct');
+const drop = document.getElementById('progdrop');
+if (bar && pc && drop) {
+  const setBar = v => {
+    bar.style.width = v + '%';
+    pc.style.left = v + '%';
+    pc.textContent = Math.round(v) + '%';
+  };
+  const tween = (from, to, dur, ease, done) => {
+    const t0 = performance.now();
+    const step = now => {
+      const k = Math.min(1, (now - t0) / dur);
+      setBar(from + (to - from) * ease(k));
+      if (k < 1) requestAnimationFrame(step); else if (done) done();
+    };
+    requestAnimationFrame(step);
+  };
+  const easeOut = t => 1 - Math.pow(1 - t, 3);
+  const easeIO = t => (t < .5) ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  setBar(0);
+  tween(0, 100, 1250, easeOut, () => {
+    drop.classList.add('show');                       // 1ST DROP appears at the end
+    setTimeout(() => {
+      drop.classList.add('dim');                      // settles grey where we stand
+      tween(100, TARGET, 950, easeIO);
+    }, 750);
+  });
 }
 </script>
 </body></html>
