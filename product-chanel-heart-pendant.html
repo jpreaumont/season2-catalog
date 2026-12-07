@@ -2,14 +2,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Heart Pendant — SEASON 2</title><style>
+@font-face{font-family:"NotoSansSC";src:url("assets/fonts/NotoSansSC-latin-VF.ttf") format("truetype-variations");font-weight:100 900;font-style:normal;}
+@font-face{font-family:"IBMPlexMono";src:url("assets/fonts/IBMPlexMono-Regular-latin.ttf");font-weight:400;}
+@font-face{font-family:"IBMPlexMono";src:url("assets/fonts/IBMPlexMono-SemiBold-latin.ttf");font-weight:600;}
 * { margin:0; padding:0; box-sizing:border-box; }
-body { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; background:#fff; color:#111; }
+body { font-family:'NotoSansSC','Noto Sans SC','PingFang SC',sans-serif; background:#fff; color:#111; }
 header { padding:26px 24px 14px; text-align:center; }
 header a { text-decoration:none; }
 header img.logo { height:41px; width:auto; }
 header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text-transform:uppercase; }
-.nav { display:flex; justify-content:center; gap:32px; padding:16px 16px 10px; flex-wrap:wrap; }
-.nav button { background:none; border:none; font-size:11px; letter-spacing:2px; text-transform:uppercase;
+.nav { display:flex; justify-content:center; gap:48px; padding:18px 16px 12px; flex-wrap:wrap; }
+.nav button { background:none; border:none; font-size:11px; letter-spacing:.24em; text-transform:uppercase;
   color:#999; cursor:pointer; padding:6px 2px 4px; border-bottom:1px solid transparent; }
 .nav button.on { color:#111; border-bottom-color:#111; }
 .intro { text-align:center; max-width:680px; margin:0 auto; padding:26px 24px 22px; border-top:1px solid #e3e3e3; border-bottom:1px solid #e3e3e3; background:#f7f6f4; }
@@ -18,11 +21,11 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 .progwrap { display:flex; align-items:center; gap:12px; max-width:600px; margin:28px auto 0; }
 .prog { position:relative; flex:1; height:7px; background:#dcdcdc; border-radius:4px; }
 .prog .bar { height:7px; background:#111; border-radius:4px; }
-.prog .pct { position:absolute; bottom:calc(100% + 5px); transform:translateX(-50%); font-size:10px; color:#444; letter-spacing:.08em; font-weight:600; }
+.prog .pct { position:absolute; bottom:calc(100% + 5px); transform:translateX(-50%); font-size:10px; color:#444; letter-spacing:.08em; font-weight:600; font-family:'IBMPlexMono',ui-monospace,monospace; }
 .drop { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; color:#111; opacity:0; transition:opacity .45s ease, color .6s ease; white-space:nowrap; }
 .drop.show { opacity:1; }
 .drop.dim { color:#999; }
-.proglabel { font-size:11px; color:#444; letter-spacing:.2em; margin-top:8px; text-transform:uppercase; font-weight:600; }
+.proglabel { font-size:11px; color:#444; letter-spacing:.14em; margin-top:8px; text-transform:uppercase; font-weight:400; font-family:'IBMPlexMono',ui-monospace,monospace; }
 .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; padding:0 2px; }
 @media (max-width:800px){ .grid { grid-template-columns:repeat(2,1fr); } }
 .card { display:block; text-decoration:none; color:inherit; position:relative; }
@@ -47,31 +50,31 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 .thumbs { display:flex; gap:6px; margin-top:10px; flex-wrap:wrap; }
 .thumbs .th { width:64px; height:80px; object-fit:cover; cursor:pointer; opacity:.55; border:1px solid #ddd; }
 .thumbs .th.on { opacity:1; border-color:#111; }
-.count { text-align:center; font-size:11px; color:#888; margin-top:8px; letter-spacing:1px; }
-.foot { text-align:center; font-size:10px; color:#bbb; padding:18px 0 30px; letter-spacing:1px; }
+.count { text-align:center; font-size:11px; color:#888; margin-top:8px; letter-spacing:.1em; font-family:'IBMPlexMono',ui-monospace,monospace; }
+.foot { text-align:center; font-size:10px; color:#bbb; padding:18px 0 30px; letter-spacing:.12em; font-family:'IBMPlexMono',ui-monospace,monospace; }
 </style>
-<link rel="icon" type="image/png" href="assets/favicon.4174b700.png">
-<link rel="apple-touch-icon" href="assets/favicon.4174b700.png"></head><body>
-<header><a href="index.html"><img class="logo" src="assets/logo.6560b8ae.png" alt="SEASON 2 再季"></a></header>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png"></head><body>
+<header><a href="index.html"><img class="logo" src="assets/logo.png" alt="SEASON 2 再季"></a></header>
 <div class="phead"><a href="index.html">← Back to 1st Drop Sale Preview</a>
 <h1>Heart Pendant</h1><div class="brand">Chanel</div></div>
 <div class="carousel">
-<div class="stage" id="stage"><img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-white.21991259.jpg" class="media on" data-i="0">
-<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-alt-white.1927cf82.jpg" class="media" data-i="1">
-<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-back-white.e294f962.jpg" class="media" data-i="2">
-<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-side34-white.7b77dbb1.jpg" class="media" data-i="3">
-<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-worn1.0761a46b.jpg" class="media" data-i="4">
-<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-hand1.5356e4c7.jpg" class="media" data-i="5">
+<div class="stage" id="stage"><img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-white.jpg" class="media on" data-i="0">
+<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-alt-white.jpg" class="media" data-i="1">
+<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-back-white.jpg" class="media" data-i="2">
+<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-side34-white.jpg" class="media" data-i="3">
+<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-worn1.jpg" class="media" data-i="4">
+<img src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-hand1.jpg" class="media" data-i="5">
 
 <button class="prev" onclick="step(-1)">‹</button><button class="next" onclick="step(1)">›</button>
 </div>
 <div class="count" id="count"></div>
-<div class="thumbs"><img class="th on" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-white.21991259.jpg" data-i="0" onclick="go(0)">
-<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-alt-white.1927cf82.jpg" data-i="1" onclick="go(1)">
-<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-back-white.e294f962.jpg" data-i="2" onclick="go(2)">
-<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-side34-white.7b77dbb1.jpg" data-i="3" onclick="go(3)">
-<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-worn1.0761a46b.jpg" data-i="4" onclick="go(4)">
-<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-hand1.5356e4c7.jpg" data-i="5" onclick="go(5)">
+<div class="thumbs"><img class="th on" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-white.jpg" data-i="0" onclick="go(0)">
+<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-front-alt-white.jpg" data-i="1" onclick="go(1)">
+<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-back-white.jpg" data-i="2" onclick="go(2)">
+<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-side34-white.jpg" data-i="3" onclick="go(3)">
+<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-worn1.jpg" data-i="4" onclick="go(4)">
+<img class="th" src="assets/chanel-heart-pendant-ACC-CHANEL-HEART-001-beauty-hand1.jpg" data-i="5" onclick="go(5)">
 </div>
 </div>
 <script>
