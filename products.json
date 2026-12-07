@@ -911,11 +911,11 @@
   "slug": "chanel-ballet-flats",
   "brand": "Chanel",
   "name": "Ballet Flats",
-  "hero": "assets/chanel-ballet-flats-hero-white-45.jpg",
+  "hero": "assets/chanel-ballet-flats-hero-white-side.jpg",
   "hover": "assets/chanel-ballet-flats-hover-beauty-closeside.jpg",
   "carousel": [
    [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white.jpg",
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-side-white.jpg",
     "img"
    ],
    [
@@ -923,7 +923,7 @@
     "img"
    ],
    [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45b-white.jpg",
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-45-white.jpg",
     "img"
    ],
    [
@@ -931,11 +931,11 @@
     "img"
    ],
    [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing1.jpg",
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-standing2.jpg",
     "img"
    ],
    [
-    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside1.jpg",
+    "assets/chanel-ballet-flats-SHOES-CHANEL-BALLET-001-beauty-closeside2.jpg",
     "img"
    ],
    [
@@ -1036,6 +1036,58 @@
    ],
    [
     "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2-v2.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Jewelry",
+  "price": null,
+  "price_lo": Infinity
+ },
+ {
+  "slug": "chanel-brooch",
+  "brand": "Chanel",
+  "name": "Brooch",
+  "hero": "assets/chanel-brooch-hero-white-front.jpg",
+  "hover": "assets/chanel-brooch-hover-beauty-pinned.jpg",
+  "carousel": [
+   [
+    "assets/chanel-brooch-JEW-CHANEL-BROOCH-001-front-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-brooch-JEW-CHANEL-BROOCH-001-back-white.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-brooch-JEW-CHANEL-BROOCH-001-beauty-pinned1.jpg",
+    "img"
+   ],
+   [
+    "assets/chanel-brooch-JEW-CHANEL-BROOCH-001-beauty-pinned2.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Jewelry",
+  "price": null,
+  "price_lo": Infinity
+ },
+ {
+  "slug": "hermes-bracelet",
+  "brand": "Herm\u00e8s",
+  "name": "Bracelet",
+  "hero": "assets/hermes-bracelet-hero-beauty-wrist.jpg",
+  "hover": "assets/hermes-bracelet-hover-beauty-wrist.jpg",
+  "carousel": [
+   [
+    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-beauty-wrist1.jpg",
+    "img"
+   ],
+   [
+    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-beauty-wrist2.jpg",
+    "img"
+   ],
+   [
+    "assets/hermes-bracelet-JEW-HERMES-BRACELET-001-inbox-detail.jpg",
     "img"
    ]
   ],
