@@ -16,7 +16,11 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 .intro p { font-size:12px; color:#555; line-height:1.7; letter-spacing:.3px; }
 .prog { max-width:560px; margin:16px auto 0; height:7px; background:#dcdcdc; border-radius:4px; }
 .prog .bar { height:7px; background:#111; border-radius:4px; }
-.proglabel { font-size:11px; color:#444; letter-spacing:2px; margin-top:8px; text-transform:uppercase; font-weight:600; }
+.proglabel { font-size:11px; color:#444; letter-spacing:.2em; margin-top:8px; text-transform:uppercase; font-weight:600; }
+.proglabel .sep { margin:0 9px; color:#bbb; }
+.proglabel .tail { opacity:0; transition:opacity .45s ease, color .6s ease; color:#111; }
+.proglabel .tail.show { opacity:1; }
+.proglabel .tail.dim { color:#999; }
 .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; padding:0 2px; }
 @media (max-width:800px){ .grid { grid-template-columns:repeat(2,1fr); } }
 .card { display:block; text-decoration:none; color:inherit; position:relative; }
