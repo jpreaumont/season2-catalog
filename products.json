@@ -963,6 +963,10 @@
     "img"
    ],
    [
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-back-white.jpg",
+    "img"
+   ],
+   [
     "assets/lv-clutch-BAG-LV-CLUTCH-001-below-white.jpg",
     "img"
    ],
@@ -971,15 +975,11 @@
     "img"
    ],
    [
-    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1.jpg",
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1-v2.jpg",
     "img"
    ],
    [
-    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm1.jpg",
-    "img"
-   ],
-   [
-    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm2.jpg",
+    "assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-chest2-v2.jpg",
     "img"
    ]
   ],
@@ -1007,7 +1007,7 @@
     "img"
    ],
    [
-    "assets/chanel-earrings-JEW-CHANEL-EARRINGS-001-beauty-earsfront2.jpg",
+    "assets/chanel-earrings-JEW-CHANEL-EARRINGS-001-beauty-earsfront1.jpg",
     "img"
    ]
   ],
@@ -1027,11 +1027,15 @@
     "img"
    ],
    [
-    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1.jpg",
+    "assets/dior-brooch-JEW-DIOR-BROOCH-001-back-white.jpg",
     "img"
    ],
    [
-    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2.jpg",
+    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1-v2.jpg",
+    "img"
+   ],
+   [
+    "assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2-v2.jpg",
     "img"
    ]
   ],

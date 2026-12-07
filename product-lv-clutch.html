@@ -49,25 +49,25 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 <div class="price tbd">Being quoted 估价中</div></div>
 <div class="carousel">
 <div class="stage" id="stage"><img src="assets/lv-clutch-BAG-LV-CLUTCH-001-front-white.2f1c7e44.jpg" class="media on" data-i="0">
-<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-below-white.91330aa9.jpg" class="media" data-i="1">
-<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-inside-detail.3f214e8c.jpg" class="media" data-i="2">
-<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1.37c3888f.jpg" class="media" data-i="3">
-<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm1.0ef7712a.jpg" class="media" data-i="4">
-<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm2.4abc4b22.jpg" class="media" data-i="5">
+<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-back-white.73ed3815.jpg" class="media" data-i="1">
+<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-below-white.91330aa9.jpg" class="media" data-i="2">
+<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-inside-detail.3f214e8c.jpg" class="media" data-i="3">
+<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1-v2.87282806.jpg" class="media" data-i="4">
+<img src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-chest2-v2.fdaef762.jpg" class="media" data-i="5">
 
 <button class="prev" onclick="step(-1)">‹</button><button class="next" onclick="step(1)">›</button>
 </div>
 <div class="count" id="count"></div>
 <div class="thumbs"><img class="th on" src="assets/lv-clutch-BAG-LV-CLUTCH-001-front-white.2f1c7e44.jpg" data-i="0" onclick="go(0)">
-<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-below-white.91330aa9.jpg" data-i="1" onclick="go(1)">
-<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-inside-detail.3f214e8c.jpg" data-i="2" onclick="go(2)">
-<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1.37c3888f.jpg" data-i="3" onclick="go(3)">
-<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm1.0ef7712a.jpg" data-i="4" onclick="go(4)">
-<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm2.4abc4b22.jpg" data-i="5" onclick="go(5)">
+<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-back-white.73ed3815.jpg" data-i="1" onclick="go(1)">
+<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-below-white.91330aa9.jpg" data-i="2" onclick="go(2)">
+<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-inside-detail.3f214e8c.jpg" data-i="3" onclick="go(3)">
+<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1-v2.87282806.jpg" data-i="4" onclick="go(4)">
+<img class="th" src="assets/lv-clutch-BAG-LV-CLUTCH-001-beauty-chest2-v2.fdaef762.jpg" data-i="5" onclick="go(5)">
 </div>
 </div>
 <script>
-const media = [{"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-front-white"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-below-white"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-inside-detail"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm1"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-beauty-underarm2"}];
+const media = [{"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-front-white"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-back-white"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-below-white"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-inside-detail"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-beauty-inhand1-v2"}, {"type": "img", "src": "lv-clutch-BAG-LV-CLUTCH-001-beauty-chest2-v2"}];
 let idx = 0;
 function show() {
   document.querySelectorAll('.media').forEach((el, i) => {

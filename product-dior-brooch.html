@@ -49,19 +49,21 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 <div class="price tbd">Being quoted 估价中</div></div>
 <div class="carousel">
 <div class="stage" id="stage"><img src="assets/dior-brooch-JEW-DIOR-BROOCH-001-front-white.1f0965c3.jpg" class="media on" data-i="0">
-<img src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1.a8ca74c0.jpg" class="media" data-i="1">
-<img src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2.74f20c82.jpg" class="media" data-i="2">
+<img src="assets/dior-brooch-JEW-DIOR-BROOCH-001-back-white.2e129133.jpg" class="media" data-i="1">
+<img src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1-v2.b390859b.jpg" class="media" data-i="2">
+<img src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2-v2.34f25fdc.jpg" class="media" data-i="3">
 
 <button class="prev" onclick="step(-1)">‹</button><button class="next" onclick="step(1)">›</button>
 </div>
 <div class="count" id="count"></div>
 <div class="thumbs"><img class="th on" src="assets/dior-brooch-JEW-DIOR-BROOCH-001-front-white.1f0965c3.jpg" data-i="0" onclick="go(0)">
-<img class="th" src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1.a8ca74c0.jpg" data-i="1" onclick="go(1)">
-<img class="th" src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2.74f20c82.jpg" data-i="2" onclick="go(2)">
+<img class="th" src="assets/dior-brooch-JEW-DIOR-BROOCH-001-back-white.2e129133.jpg" data-i="1" onclick="go(1)">
+<img class="th" src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1-v2.b390859b.jpg" data-i="2" onclick="go(2)">
+<img class="th" src="assets/dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2-v2.34f25fdc.jpg" data-i="3" onclick="go(3)">
 </div>
 </div>
 <script>
-const media = [{"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-front-white"}, {"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1"}, {"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2"}];
+const media = [{"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-front-white"}, {"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-back-white"}, {"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned1-v2"}, {"type": "img", "src": "dior-brooch-JEW-DIOR-BROOCH-001-beauty-pinned2-v2"}];
 let idx = 0;
 function show() {
   document.querySelectorAll('.media').forEach((el, i) => {
