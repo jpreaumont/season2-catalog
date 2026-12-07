@@ -192,14 +192,24 @@ if (bar && pc && drop) {
   };
   const easeOut = t => 1 - Math.pow(1 - t, 3);
   const easeIO = t => (t < .5) ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-  setBar(0);
-  tween(0, 100, 1250, easeOut, () => {
-    drop.classList.add('show');                       // 1ST DROP appears at the end
-    setTimeout(() => {
-      drop.classList.add('dim');                      // settles grey where we stand
-      tween(100, TARGET, 950, easeIO);
-    }, 750);
-  });
+  const wrap = bar.parentElement;
+  wrap.style.opacity = '0';
+  wrap.style.transition = 'opacity .35s ease';
+  const start = () => {
+    setBar(0);
+    wrap.style.opacity = '1';
+    tween(0, 100, 1250, easeOut, () => {
+      drop.classList.add('show');                     // 1ST DROP appears at the end
+      setTimeout(() => {
+        drop.classList.add('dim');                    // settles grey where we stand
+        tween(100, TARGET, 950, easeIO);
+      }, 750);
+    });
+  };
+  // 2026-12-07 Julien: start ONLY after the page has fully loaded (+ a beat) —
+  // the bar must never read as the page's own loading progress
+  if (document.readyState === 'complete') setTimeout(start, 350);
+  else window.addEventListener('load', () => setTimeout(start, 350));
 }
 </script>
 </body></html>
