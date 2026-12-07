@@ -43,9 +43,7 @@
     "vid"
    ]
   ],
-  "cat": "Shoes",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Shoes"
  },
  {
   "slug": "prada-symbole-tote",
@@ -95,9 +93,7 @@
     "vid"
    ]
   ],
-  "cat": "Bags",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Bags"
  },
  {
   "slug": "chanel-blue-tweed-jacket",
@@ -131,9 +127,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-grey-sequin-coat",
@@ -167,9 +161,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a521,200 \u2013 \u00a522,900",
-  "price_lo": 21200.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-paint-tweed-jacket",
@@ -203,9 +195,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a59,300 \u2013 \u00a511,000",
-  "price_lo": 9300.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-black-tweed-jacket",
@@ -239,9 +229,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a512,700 \u2013 \u00a514,400",
-  "price_lo": 12700.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "saint-laurent-black-vest",
@@ -271,9 +259,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-cream-tweed-jacket",
@@ -307,9 +293,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-multicolor-tweed-jacket",
@@ -343,9 +327,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a512,700 \u2013 \u00a514,400",
-  "price_lo": 12700.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "prada-quilted-jacket",
@@ -379,9 +361,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "prada-black-top",
@@ -411,9 +391,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "prada-blue-shirt",
@@ -447,9 +425,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "prada-white-shirt",
@@ -483,9 +459,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-heart-pendant",
@@ -519,9 +493,7 @@
     "img"
    ]
   ],
-  "cat": "Jewelry",
-  "price": "\u00a56,700 \u2013 \u00a58,400",
-  "price_lo": 6700.0
+  "cat": "Jewelry"
  },
  {
   "slug": "chanel-airpods-holder",
@@ -555,9 +527,7 @@
     "img"
    ]
   ],
-  "cat": "Accessories",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Accessories"
  },
  {
   "slug": "prada-t-shirt",
@@ -595,9 +565,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-cream-skirt",
@@ -635,9 +603,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a52,000 \u2013 \u00a52,500",
-  "price_lo": 2000.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-black-dress",
@@ -675,9 +641,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a53,400 \u2013 \u00a54,300",
-  "price_lo": 3400.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "chanel-rainbow-ensemble",
@@ -715,9 +679,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": "\u00a511,000 \u2013 \u00a513,600",
-  "price_lo": 11000.0
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "saint-laurent-blue-shirt",
@@ -763,9 +725,7 @@
     "vid"
    ]
   ],
-  "cat": "Ready-to-Wear",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Ready-to-Wear"
  },
  {
   "slug": "saint-laurent-rain-coat",
@@ -807,9 +767,7 @@
     "vid"
    ]
   ],
-  "cat": "Men",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Men"
  },
  {
   "slug": "prada-loafers",
@@ -855,9 +813,7 @@
     "img"
    ]
   ],
-  "cat": "Shoes",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Shoes"
  },
  {
   "slug": "saint-laurent-heels",
@@ -903,9 +859,7 @@
     "img"
    ]
   ],
-  "cat": "Shoes",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Shoes"
  },
  {
   "slug": "chanel-ballet-flats",
@@ -927,9 +881,7 @@
     "img"
    ]
   ],
-  "cat": "Shoes",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Shoes"
  },
  {
   "slug": "lv-clutch",
@@ -959,9 +911,7 @@
     "img"
    ]
   ],
-  "cat": "Bags",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Bags"
  },
  {
   "slug": "chanel-earrings",
@@ -987,9 +937,7 @@
     "img"
    ]
   ],
-  "cat": "Jewelry",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Jewelry"
  },
  {
   "slug": "dior-brooch",
@@ -1011,9 +959,7 @@
     "img"
    ]
   ],
-  "cat": "Jewelry",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Jewelry"
  },
  {
   "slug": "chanel-brooch",
@@ -1035,9 +981,7 @@
     "img"
    ]
   ],
-  "cat": "Jewelry",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Jewelry"
  },
  {
   "slug": "hermes-bracelet",
@@ -1059,8 +1003,6 @@
     "img"
    ]
   ],
-  "cat": "Jewelry",
-  "price": null,
-  "price_lo": Infinity
+  "cat": "Jewelry"
  }
 ]
