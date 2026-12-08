@@ -25,9 +25,8 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 .prog { position:relative; flex:1; height:7px; background:#dcdcdc; border-radius:4px; }
 .prog .bar { height:7px; background:#111; border-radius:4px; }
 .prog .pct { position:absolute; bottom:calc(100% + 5px); transform:translateX(-50%); font-size:10px; color:#444; letter-spacing:.08em; font-weight:600; font-family:'IBMPlexMono',ui-monospace,monospace; }
-.drop { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; color:#111; opacity:0; transition:opacity .45s ease, color .6s ease; white-space:nowrap; }
-.drop.show { opacity:1; }
-.drop.dim { color:#999; }
+.drop { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; color:#999; transition:color .45s ease; white-space:nowrap; }
+.drop.ink { color:#111; }
 .proglabel { font-size:11px; color:#444; letter-spacing:.14em; margin-top:8px; text-transform:uppercase; font-weight:400; font-family:'IBMPlexMono',ui-monospace,monospace; }
 .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; padding:0 2px; }
 @media (max-width:800px){ .grid { grid-template-columns:repeat(2,1fr); } }
@@ -196,20 +195,29 @@ if (bar && pc && drop) {
   wrap.style.opacity = '0';
   wrap.style.transition = 'opacity .35s ease';
   const start = () => {
-    setBar(0);
+    setBar(0);                                   // chip grey from the very start (always visible)
     wrap.style.opacity = '1';
     tween(0, 100, 1250, easeOut, () => {
-      drop.classList.add('show');                     // 1ST DROP appears at the end
+      drop.classList.add('ink');                // black when the bar hits 100%
       setTimeout(() => {
-        drop.classList.add('dim');                    // settles grey where we stand
+        drop.classList.remove('ink');           // back to grey where we stand
         tween(100, TARGET, 950, easeIO);
       }, 750);
     });
   };
-  // 2026-12-07 Julien: start ONLY after the page has fully loaded (+ a beat) —
-  // the bar must never read as the page's own loading progress
-  if (document.readyState === 'complete') setTimeout(start, 350);
-  else window.addEventListener('load', () => setTimeout(start, 350));
+  // 2026-12-07/08 Julien: the bar must NEVER read as the page's own loading progress.
+  // Gate: window load -> every image DECODED (covers cache-warm reloads where load
+  // fires before paint) -> next paint frame -> a settle beat. Only then: start.
+  const whenReady = (fn) => {
+    const afterLoad = () => {
+      const decodes = [...document.images].map(im =>
+        im.decode ? im.decode().catch(() => {}) : Promise.resolve());
+      Promise.all(decodes).then(() => requestAnimationFrame(() => requestAnimationFrame(fn)));
+    };
+    if (document.readyState === 'complete') afterLoad();
+    else window.addEventListener('load', afterLoad);
+  };
+  whenReady(() => setTimeout(start, 400));
 }
 </script>
 </body></html>

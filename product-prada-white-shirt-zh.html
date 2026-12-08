@@ -25,9 +25,8 @@ header p { font-size:11px; color:#888; letter-spacing:2px; margin-top:10px; text
 .prog { position:relative; flex:1; height:7px; background:#dcdcdc; border-radius:4px; }
 .prog .bar { height:7px; background:#111; border-radius:4px; }
 .prog .pct { position:absolute; bottom:calc(100% + 5px); transform:translateX(-50%); font-size:10px; color:#444; letter-spacing:.08em; font-weight:600; font-family:'IBMPlexMono',ui-monospace,monospace; }
-.drop { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; color:#111; opacity:0; transition:opacity .45s ease, color .6s ease; white-space:nowrap; }
-.drop.show { opacity:1; }
-.drop.dim { color:#999; }
+.drop { font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:600; color:#999; transition:color .45s ease; white-space:nowrap; }
+.drop.ink { color:#111; }
 .proglabel { font-size:11px; color:#444; letter-spacing:.14em; margin-top:8px; text-transform:uppercase; font-weight:400; font-family:'IBMPlexMono',ui-monospace,monospace; }
 .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; padding:0 2px; }
 @media (max-width:800px){ .grid { grid-template-columns:repeat(2,1fr); } }
