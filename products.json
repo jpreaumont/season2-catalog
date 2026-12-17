@@ -898,6 +898,90 @@
   "cat": "Men"
  },
  {
+  "slug": "loewe-pink-pumps",
+  "brand": "Loewe",
+  "name": "Pink Embellished Pumps",
+  "hero": "assets/loewe-pink-pumps-hero-white-side.47e90359.jpg",
+  "hover": "assets/loewe-pink-pumps-hover-beauty-closeside.05d5a7cc.jpg",
+  "carousel": [
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-side-white.47e90359.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-front-white.7b385399.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-45-white.aecc504f.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-back-white.bf38df5d.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-beauty-standing1.abf1282c.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-beauty-closeside1.05d5a7cc.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-beauty-closeup1.bc1684b9.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-pink-pumps-SHOES-LOEWE-PINK-001-beauty-closeup2.35469ee5.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Shoes"
+ },
+ {
+  "slug": "loewe-black-mules",
+  "brand": "Loewe",
+  "name": "Black Heeled Mules",
+  "hero": "assets/loewe-black-mules-hero-white-side.4edfc44a.jpg",
+  "hover": "assets/loewe-black-mules-hover-beauty-closeside.8ec16125.jpg",
+  "carousel": [
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-side-white.4edfc44a.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-front-white.afac45b6.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-45-white.d4ebc744.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-back-white.5623bcca.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-beauty-standing1.cff497ef.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-beauty-closeside2.8ec16125.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-beauty-closeup1.051028f5.jpg",
+    "img"
+   ],
+   [
+    "assets/loewe-black-mules-SHOES-LOEWE-MULES-001-beauty-closeup2.c7318224.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Shoes"
+ },
+ {
   "slug": "prada-loafers",
   "brand": "Prada",
   "name": "Black Loafers",
