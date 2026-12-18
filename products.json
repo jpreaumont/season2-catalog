@@ -60,20 +60,6 @@
   "cat": "Bags"
  },
  {
-  "slug": "moynat-bottle",
-  "brand": "Moynat",
-  "name": "Bottle with Leather Carrier",
-  "hero": "assets/moynat-bottle-hero-front.b422b3dc.jpg",
-  "hover": "assets/moynat-bottle-hover-front.b422b3dc.jpg",
-  "carousel": [
-   [
-    "assets/moynat-bottle-ACC-MOYNAT-BOTTLE-001-front-white.b422b3dc.jpg",
-    "img"
-   ]
-  ],
-  "cat": "Accessories"
- },
- {
   "slug": "prada-mules",
   "brand": "Prada",
   "name": "Black Heeled Mules",
@@ -1290,5 +1276,19 @@
    ]
   ],
   "cat": "Jewelry"
+ },
+ {
+  "slug": "moynat-bottle",
+  "brand": "Moynat",
+  "name": "Bottle with Leather Carrier",
+  "hero": "assets/moynat-bottle-hero-front.b422b3dc.jpg",
+  "hover": "assets/moynat-bottle-hover-front.b422b3dc.jpg",
+  "carousel": [
+   [
+    "assets/moynat-bottle-ACC-MOYNAT-BOTTLE-001-front-white.b422b3dc.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Accessories"
  }
 ]
