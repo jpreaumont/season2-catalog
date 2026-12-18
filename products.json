@@ -1,5 +1,79 @@
 [
  {
+  "slug": "fendi-wide-leg-trousers",
+  "brand": "Fendi",
+  "name": "Black Wide-Leg Trousers",
+  "hero": "assets/fendi-wide-leg-trousers-hero-crop.64b2bbc8.jpg",
+  "hover": "assets/fendi-wide-leg-trousers-hover-front.5b06ba0b.jpg",
+  "carousel": [
+   [
+    "assets/fendi-wide-leg-trousers-RTW-BLACK-TROUSERS-001-crop-FINAL.64b2bbc8.jpg",
+    "img"
+   ],
+   [
+    "assets/fendi-wide-leg-trousers-RTW-BLACK-TROUSERS-001-beauty-front.5b06ba0b.jpg",
+    "img"
+   ],
+   [
+    "assets/fendi-wide-leg-trousers-RTW-BLACK-TROUSERS-001-beauty-full.347fd91e.jpg",
+    "img"
+   ],
+   [
+    "assets/fendi-wide-leg-trousers-RTW-BLACK-TROUSERS-001-beauty-mid.35d84abd.jpg",
+    "img"
+   ],
+   [
+    "assets/fendi-wide-leg-trousers-RTW-BLACK-TROUSERS-001-beauty-side.4a91a465.jpg",
+    "img"
+   ],
+   [
+    "assets/fendi-wide-leg-trousers-RTW-BLACK-TROUSERS-001-beauty-back.c3a8ffe8.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Ready-to-Wear"
+ },
+ {
+  "slug": "celine-leather-bag",
+  "brand": "Celine",
+  "name": "Black Leather Bag",
+  "hero": "assets/celine-leather-bag-hero-front.6333ba6b.jpg",
+  "hover": "assets/celine-leather-bag-hover-underarm.d9f07e2b.jpg",
+  "carousel": [
+   [
+    "assets/celine-leather-bag-BAG-CELINE-LEATHER-001-front-white.6333ba6b.jpg",
+    "img"
+   ],
+   [
+    "assets/celine-leather-bag-BAG-CELINE-LEATHER-001-back-white.fe6bad71.jpg",
+    "img"
+   ],
+   [
+    "assets/celine-leather-bag-BAG-CELINE-LEATHER-001-side-white.099e910d.jpg",
+    "img"
+   ],
+   [
+    "assets/celine-leather-bag-BAG-CELINE-LEATHER-001-beauty-underarm1.d9f07e2b.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Bags"
+ },
+ {
+  "slug": "moynat-bottle",
+  "brand": "Moynat",
+  "name": "Bottle with Leather Carrier",
+  "hero": "assets/moynat-bottle-hero-front.b422b3dc.jpg",
+  "hover": "assets/moynat-bottle-hover-front.b422b3dc.jpg",
+  "carousel": [
+   [
+    "assets/moynat-bottle-ACC-MOYNAT-BOTTLE-001-front-white.b422b3dc.jpg",
+    "img"
+   ]
+  ],
+  "cat": "Accessories"
+ },
+ {
   "slug": "prada-mules",
   "brand": "Prada",
   "name": "Black Heeled Mules",
